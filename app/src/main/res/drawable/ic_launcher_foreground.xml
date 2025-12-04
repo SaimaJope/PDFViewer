@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- PDF Document Icon -->
+    <group
+        android:translateX="27"
+        android:translateY="22">
+
+        <!-- Document shape -->
+        <path
+            android:fillColor="#E7F2DF"
+            android:pathData="M0,8 L0,56 C0,59.3 2.7,62 6,62 L48,62 C51.3,62 54,59.3 54,56 L54,18 L36,0 L6,0 C2.7,0 0,2.7 0,6 Z"/>
+
+        <!-- Folded corner -->
+        <path
+            android:fillColor="#A2D92B"
+            android:pathData="M36,0 L36,12 C36,15.3 38.7,18 42,18 L54,18 L36,0 Z"/>
+
+        <!-- PDF text -->
+        <path
+            android:fillColor="#118C53"
+            android:pathData="M10,35 L10,50 L14,50 L14,45 L17,45 C20.3,45 23,42.8 23,39.5 C23,36.2 20.3,35 17,35 L10,35 Z M14,38 L16.5,38 C18,38 19,38.8 19,40 C19,41.2 18,42 16.5,42 L14,42 L14,38 Z"/>
+
+        <path
+            android:fillColor="#118C53"
+            android:pathData="M25,35 L25,50 L29,50 L29,45 L31,45 C35.5,45 39,42 39,40 C39,36.5 36,35 32,35 L25,35 Z M29,38 L31.5,38 C33.5,38 35,38.8 35,40 C35,41.2 33.5,42 31.5,42 L29,42 L29,38 Z"/>
+
+        <path
+            android:fillColor="#118C53"
+            android:pathData="M41,35 L41,50 L45,50 L45,44 L51,44 L51,41 L45,41 L45,38 L52,38 L52,35 L41,35 Z"/>
+    </group>
+</vector>

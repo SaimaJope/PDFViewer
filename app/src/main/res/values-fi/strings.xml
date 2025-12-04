@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PDF-lukija</string>
+
+    <!-- Home Screen -->
+    <string name="open_file">Avaa tiedosto</string>
+    <string name="recent_files">Viimeisimmät tiedostot</string>
+    <string name="no_recent_files">Ei viimeaikaisia tiedostoja</string>
+    <string name="select_pdf">Valitse PDF-tiedosto</string>
+
+    <!-- PDF Viewer -->
+    <string name="page_of">Sivu %1$d / %2$d</string>
+    <string name="go_to_page">Siirry sivulle</string>
+    <string name="enter_page_number">Syötä sivunumero</string>
+    <string name="cancel">Peruuta</string>
+    <string name="go">Siirry</string>
+    <string name="invalid_page">Virheellinen sivunumero</string>
+
+    <!-- Errors -->
+    <string name="error_loading_pdf">Virhe ladattaessa PDF-tiedostoa</string>
+    <string name="error_opening_file">Tiedostoa ei voitu avata</string>
+    <string name="permission_denied">Tallennustilan käyttöoikeus vaaditaan</string>
+
+    <!-- Actions -->
+    <string name="share">Jaa</string>
+    <string name="zoom_in">Lähennä</string>
+    <string name="zoom_out">Loitonna</string>
+    <string name="fit_to_screen">Sovita näyttöön</string>
+    <string name="previous_page">Edellinen sivu</string>
+    <string name="next_page">Seuraava sivu</string>
+    <string name="close">Sulje</string>
+
+    <!-- Settings -->
+    <string name="settings">Asetukset</string>
+    <string name="dark_mode">Tumma tila</string>
+    <string name="language">Kieli</string>
+    <string name="about">Tietoja</string>
+    <string name="version">Versio %1$s</string>
+</resources>
